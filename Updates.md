@@ -1,8 +1,7 @@
-# Progress Updates :calendar: #
-## Background :milky_way: ##
+## Background 🌌 ##
 As mentioned before, this project is mainly used as a means for me to handle a large number of pdf files that I need to sort out. The project itself is quite improvised with no extensive planning involved. It's mostly a Java refresher and an introduction to Swing, so I didn't do any sort of prep like sketching what the UI looks like, etc. 
 
-## Optimizations :hammer: ##
+## Optimizations 🔨 ##
 After I was done with the bulk of the project, I figured it was a good idea to optimize the application a bit. Initially, the application was laid out such that everytime a new menu was accessed, a new instance of that menu was created. This worked fine, but I thought there was going to be some problems when it comes to memory since a lot of these new instances were going to be redundant. So I decided to utilize the singleton design pattern on the 4 menus (main, concat, reverse, merge). But this ended up making the whole thing much slower after accessing different menus for a couple of times. I don't really know why this is, but one theory is that it might have to do with recursive method calling, where a menu calls a method of another menu which calls a method of itself and this repeats over and over again, causing an exponential increase in time complexity. I decided that this was probably not going to work so I came up with four ideas. 
 
 ### Idea #1: Store Instances of the 3 Other Menus in each Menu ###
