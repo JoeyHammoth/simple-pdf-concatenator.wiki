@@ -42,3 +42,6 @@ Extension has been fully implemented! I have implemented the entire setVisibilit
 
 ## Extension #3: Highlighting Unfilled Required Fields  🥉 ###
 This extension is pretty self explanatory. If the user has not filled in any required fields and clicked on the concatenate/merge/reverse button, the system will highlight these fields in order to prompt the user to fill them in. Maybe also add an asterisk next to the required fields initially as a means of conveying that information in a clearer way.
+
+### Update #1 (1:36 AM 2/12/24) ###
+This took way longer than expected where I had to add a number of few methods in the menu and chooser classes. Overall, pretty tough. 
